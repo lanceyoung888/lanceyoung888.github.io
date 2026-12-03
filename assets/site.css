@@ -282,3 +282,40 @@ body::after {
   content: ""; position: fixed; inset: 0; z-index: 50; pointer-events: none; opacity: 0.09; mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 -0.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
+
+/* Home: video header with the text laid on top */
+.home .nav { position: absolute; inset: 0 0 auto; z-index: 3; }
+.vhero { position: relative; padding: 0; min-height: clamp(600px, 92vh, 940px); display: flex; align-items: flex-end; overflow: hidden; isolation: isolate; }
+.vhero-media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.vhero::after { content: ""; position: absolute; inset: 0; z-index: -1;
+  background:
+    linear-gradient(180deg, oklch(0.185 0.006 250 / 0.55) 0%, transparent 22%),
+    linear-gradient(0deg, var(--bg) 0%, oklch(0.185 0.006 250 / 0.82) 32%, oklch(0.185 0.006 250 / 0.25) 70%),
+    radial-gradient(60% 70% at 0% 100%, oklch(0.58 0.21 26 / 0.28), transparent 70%); }
+.vhero-text { position: relative; width: 100%; padding-top: 140px; padding-bottom: clamp(40px, 6vw, 80px); }
+.vhero-text h1 { max-width: 14ch; }
+.vhero-text .lede { margin-top: 28px; max-width: 56ch; }
+.vhero-text .actions { margin-top: 32px; display: flex; gap: 14px; flex-wrap: wrap; }
+.vhero-cap { margin-top: 36px; font-size: var(--step-small); color: var(--ink-2); }
+
+/* Red glow behind text that sits on a photo or video, so it reads without a busy box */
+.lift { text-shadow: 0 1px 2px oklch(0 0 0 / 0.55), 0 4px 28px oklch(0.5 0.2 26 / 0.65); }
+
+/* Section headings laid on a photo band */
+.band { position: relative; overflow: hidden; border-radius: var(--radius); isolation: isolate; }
+.band img { width: 100%; height: clamp(220px, 30vw, 420px); object-fit: cover; }
+.band::after { content: ""; position: absolute; inset: 0; z-index: 0;
+  background: linear-gradient(0deg, oklch(0.185 0.006 250 / 0.88) 0%, oklch(0.185 0.006 250 / 0.35) 55%, transparent 100%),
+              radial-gradient(55% 80% at 0% 100%, oklch(0.58 0.21 26 / 0.30), transparent 70%); }
+.band h2 { position: absolute; z-index: 1; left: clamp(20px, 3vw, 40px); bottom: clamp(18px, 2.6vw, 34px); max-width: 80%; }
+.band figcaption { position: absolute; z-index: 1; right: clamp(16px, 2.4vw, 32px); bottom: clamp(18px, 2.6vw, 34px); margin: 0; }
+@media (max-width: 600px) { .band figcaption { display: none; } }
+.band + .accs { margin-top: 8px; }
+.vhero-text h1 { max-width: 20ch; }
+.vhero::after {
+  background:
+    linear-gradient(180deg, oklch(0.185 0.006 250 / 0.5) 0%, transparent 20%),
+    linear-gradient(0deg, var(--bg) 0%, oklch(0.185 0.006 250 / 0.7) 30%, oklch(0.185 0.006 250 / 0.1) 72%),
+    radial-gradient(60% 70% at 0% 100%, oklch(0.58 0.21 26 / 0.26), transparent 70%); }
+.lift { text-shadow: 0 1px 2px oklch(0 0 0 / 0.5), 0 4px 30px oklch(0.5 0.2 26 / 0.5); }
+.home .accs { max-width: none; }

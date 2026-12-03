@@ -21,7 +21,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
+<body class="home">
 <header class="nav">
   <a class="mark" href="index.html">Lance Young</a>
   <nav aria-label="Main"><ul>
@@ -32,23 +32,25 @@
   </ul></nav>
 </header>
 <main>
-<section class="hero wrap" aria-labelledby="top">
-  <h1 id="top" class="home-h1">What I've built with AI</h1>
-  <div class="grid" style="margin-top:36px;align-items:end">
-    <p class="lede span-7">I'm Lance, a sophomore at WashU Olin and the Business Team Lead on WashU Racing. I use Claude to build the tools I need for the team, for school and for my internship search. Here are the ones I use most, and why I set them up the way I did.</p>
-    <div class="actions span-5" style="margin-top:0;justify-content:flex-end">
+<section class="vhero" aria-labelledby="top">
+  <video class="vhero-media" src="assets/img/testing-loop.mp4" poster="assets/img/testing-loop-poster.jpg" autoplay muted loop playsinline aria-label="The car driving an autocross course at a spring testing day"></video>
+  <div class="vhero-text wrap">
+    <h1 id="top" class="home-h1 lift">What I've built with AI</h1>
+    <p class="lede lift">I'm Lance, a sophomore at WashU Olin and the Business Team Lead on WashU Racing. I use Claude to build the tools I need for the team, for school and for my internship search. Here are the ones I use most, and why I set them up the way I did.</p>
+    <div class="actions">
       <a class="btn" href="#builds">See my work</a>
       <a class="btn quiet" href="#how">How I use AI</a>
     </div>
+    <p class="vhero-cap">Testing day, April 2026.</p>
   </div>
-  <figure class="hero-photo">
-    <img src="assets/img/car-endurance-pan.jpg" srcset="assets/img/car-endurance-pan-1100.jpg 1100w, assets/img/car-endurance-pan.jpg 2200w" sizes="100vw" alt="The WashU Racing car at speed past the crowd during endurance, panned so the background blurs" width="2200" height="943">
-    <figcaption>Endurance at Formula SAE Michigan, May 2026.</figcaption>
-  </figure>
 </section>
 
 <section class="wrap" id="builds" aria-labelledby="builds-h">
-  <h2 id="builds-h">What I've worked on</h2>
+  <figure class="band">
+    <img src="assets/img/car-endurance-pan.jpg" srcset="assets/img/car-endurance-pan-1100.jpg 1100w, assets/img/car-endurance-pan.jpg 2200w" sizes="100vw" alt="The WashU Racing car at speed past the crowd during endurance, panned so the background blurs" width="2200" height="943" loading="lazy">
+    <h2 id="builds-h" class="lift">What I've worked on</h2>
+    <figcaption>Endurance at Formula SAE Michigan, May 2026.</figcaption>
+  </figure>
   <div class="accs">
     <details class="acc">
       <summary><span class="acc-t">Sponsorship operations</span><span class="acc-i" aria-hidden="true"></span></summary>
@@ -73,17 +75,17 @@
   </div>
 </section>
 
-<section class="wrap" aria-label="Testing day footage">
-  <video class="video" src="assets/img/testing-loop.mp4" poster="assets/img/testing-loop-poster.jpg" autoplay muted loop playsinline aria-label="The car driving an autocross course at a spring testing day"></video>
-  <p class="frag-cap">Testing day, April 2026.</p>
-</section>
 
 <section class="wrap" id="how" aria-labelledby="how-h">
-  <h2 id="how-h">How I use AI</h2>
+  <figure class="band">
+    <img src="assets/img/car-autocross-1100.jpg" srcset="assets/img/car-autocross-1100.jpg 1100w, assets/img/car-autocross.jpg 2200w" sizes="100vw" alt="The WashU Racing car cornering through the autocross course" width="1100" height="734" loading="lazy">
+    <h2 id="how-h" class="lift">How I use AI</h2>
+    <figcaption>Autocross at Formula SAE Michigan, May 2026.</figcaption>
+  </figure>
   <div class="accs">
     <details class="acc">
-      <summary><span class="acc-t">I check the first one myself</span><span class="acc-i" aria-hidden="true"></span></summary>
-      <div class="acc-b"><p>Before I let it send sponsor forms to the University on its own, I approved the first one by hand. A bad form goes straight to University staff with our team's name on it.</p></div>
+      <summary><span class="acc-t">I approve the first sponsor form before the rest go out</span><span class="acc-i" aria-hidden="true"></span></summary>
+      <div class="acc-b"><p>Before the system sent sponsor forms to the University on its own, I read and approved the first one by hand. A bad form goes straight to University staff with our team's name on it.</p></div>
     </details>
     <details class="acc">
       <summary><span class="acc-t">Claude needs evidence before it can update my trackers</span><span class="acc-i" aria-hidden="true"></span></summary>
