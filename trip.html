@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group trip planning dashboard | Lance Young</title>
+<meta name="description" content="A daily agent Lance Young set up to price spring break flights for six people across five LA airports and call buy or wait against his rule.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Group trip planning dashboard | Lance Young">
+<meta property="og:description" content="A daily agent Lance Young set up to price spring break flights for six people across five LA airports and call buy or wait against his rule.">
+<meta property="og:url" content="https://lanceyoung888.github.io/trip.html">
+<meta property="og:image" content="https://lanceyoung888.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="nav">
+  <a class="mark" href="index.html">Lance Young</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="index.html#builds">Builds</a></li>
+    <li><a href="index.html#how">How I work</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="assets/Lance-Young-Resume-2026.pdf">Resume</a></li>
+  </ul></nav>
+</header>
+<main>
+<section class="case-hero wrap" aria-labelledby="top">
+  <h1 id="top">Group trip planning dashboard</h1>
+  <div class="grid" style="margin-top:32px">
+    <div class="span-6">
+      <p class="lede">Six of us are going to LA and Mammoth for spring break. I built a dashboard for the plan and costs, plus an agent that checks flight prices once a day across five LA airports and calls buy or wait based on my rule.</p>
+      <p style="margin-top:40px"><a class="btn" href="#dash-h">See the dashboard</a></p>
+    </div>
+    <div class="span-6">
+      <div class="drawing frag" data-ui data-trip-chart aria-describedby="chart-note"></div>
+      <p class="small" id="chart-note" style="margin-top:10px">Real logged prices per person. From Nov 26 the agent searches the whole market and adds any extra rental car cost at the airport it picks.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="wrap" aria-labelledby="dash-h">
+  <h2 id="dash-h">The dashboard and the alert</h2>
+  <p class="lede" style="margin-top:20px">Five of the daily checks, with their real prices. The calls and the sample alert use today's $600 rule.</p>
+  <div class="grid" style="margin-top:40px;align-items:start">
+    <div class="span-7">
+      <div class="sheet frag" data-ui><table style="min-width:0">
+        <thead><tr><th scope="col">Check</th><th scope="col">Per person</th><th scope="col">Flights only</th><th scope="col">Out / back</th><th scope="col">Group</th><th scope="col">Call under today's rule</th></tr></thead>
+        <tbody>
+          <tr><td>Nov 26</td><td>$545</td><td>$531</td><td>ONT / ONT</td><td>7</td><td>Wait</td></tr>
+          <tr><td>Nov 27</td><td>$539</td><td>$525</td><td>ONT / ONT</td><td>7</td><td>Wait</td></tr>
+          <tr><td>Nov 29</td><td>$538</td><td>$521</td><td>ONT / ONT</td><td>6</td><td>Wait</td></tr>
+          <tr><td>Dec 1</td><td>$574</td><td>$574</td><td>LAX / LAX</td><td>6</td><td>Wait</td></tr>
+          <tr><td>Dec 2</td><td>$552</td><td>$459</td><td>BUR / ONT</td><td>6</td><td>Wait</td></tr>
+        </tbody></table></div>
+      <p class="frag-cap">Dec 2's flights alone were $459, but Burbank and Ontario add car cost, so the real price is $552.</p>
+    </div>
+    <div class="span-5">
+      <div class="frag chat" data-ui>
+        <p class="who">Spring break flight watch</p>
+        <p><b>WAIT.</b> $552 a person for six: out to Burbank, back from Ontario, car cost included. Between $450 and $600, so hold for a dip.</p>
+        <p>Flights only: $459. Deadline Jan 31.</p>
+        <p>Rule: buy at $450 or less; buy if above $600 on two checks in a row; otherwise buy by Jan 31.</p>
+        <p>Cheapest qualifying flights each way across LAX, SNA, LGB, BUR and ONT, one stop at most.</p>
+      </div>
+      <p class="frag-cap">Email and text only on a buy call. Otherwise a quiet notification.</p>
+    </div>
+  </div>
+  <figure style="margin-top:56px;max-width:1100px">
+    <div class="scroll-x"><img class="shot" src="assets/img/trip-dashboard.jpg" alt="Two cards from the trip dashboard: cost per person if you ski, $885, and if you don't, $665" width="1568" height="207" loading="lazy"></div>
+    <figcaption>The real dashboard, cropped: cost per person for skiers and non-skiers.</figcaption>
+  </figure>
+</section>
+
+<section class="wrap" aria-labelledby="calls-h">
+  <h2 id="calls-h" style="margin-bottom:40px">Key calls</h2>
+  <div class="calls">
+    <article class="call">
+      <h3>Two totals, not one average</h3>
+      <p>Not all six of us are skiing. The dashboard shows a skiing and a non-skiing cost per person, so nobody pays for lift tickets they won't use.</p>
+    </article>
+    <article class="call">
+      <h3>One change, every copy</h3>
+      <p>When the group went from seven to six, I set a checklist: update the dashboard and the agent's instructions in one pass, recompute totals in code, then search for leftover old numbers.</p>
+    </article>
+    <article class="call">
+      <h3>Move the stop-loss</h3>
+      <p>Once prices started including the rental car on Nov 26, every check landed above $530, so the threshold no longer marked a real jump. I raised it to $600 to match the new baseline.</p>
+    </article>
+    <article class="call">
+      <h3>It reads, I book</h3>
+      <p>The agent can see prices but can't buy anything. Spending money for six people stays my call, so it recommends and I book.</p>
+    </article>
+  </div>
+</section>
+
+<nav class="next wrap" aria-label="Next build"><span class="small">Next build</span><a href="consulting.html">Utility hookup ROI model</a></nav>
+
+</main>
+<footer class="footer" id="contact">
+  <div class="footer-name">
+    <img class="headshot" src="assets/img/headshot-480.jpg" alt="Portrait of Lance Young" width="480" height="480" loading="lazy">
+    <p class="big">Lance Young</p>
+  </div>
+  <div class="row">
+    <p>Sophomore at WashU Olin. Business Team Lead, WashU Racing.</p>
+    <ul>
+      <li><a href="mailto:ldyoung0814@gmail.com">ldyoung0814@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/lanceyoung88">LinkedIn</a></li>
+      <li><a href="assets/Lance-Young-Resume-2026.pdf">Resume</a></li>
+    </ul>
+  </div>
+  <div class="row"><p>Photos and footage by me, WashU Racing 2026. Built with Claude.</p></div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

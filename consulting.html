@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utility hookup ROI model | Lance Young</title>
+<meta name="description" content="A student consulting case study: the research setup Lance Young designed and an ROI model showing how many days of avoided utility delay pay for a coordinator's fee.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Utility hookup ROI model | Lance Young">
+<meta property="og:description" content="A student consulting case study: the research setup Lance Young designed and an ROI model showing how many days of avoided utility delay pay for a coordinator's fee.">
+<meta property="og:url" content="https://lanceyoung888.github.io/consulting.html">
+<meta property="og:image" content="https://lanceyoung888.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="nav">
+  <a class="mark" href="index.html">Lance Young</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="index.html#builds">Builds</a></li>
+    <li><a href="index.html#how">How I work</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="assets/Lance-Young-Resume-2026.pdf">Resume</a></li>
+  </ul></nav>
+</header>
+<main>
+<section class="case-hero wrap" aria-labelledby="top">
+  <div class="grid">
+    <div class="span-7">
+      <h1 id="top">What a day of delay is worth</h1>
+      <p class="lede" style="margin-top:32px">A student consulting project for a small engineering firm. Their clients see the cost of utility coordination but not the savings, so I set up the research and an ROI model showing how many days of avoided delay pay for the fee.</p>
+      <p style="margin-top:40px"><a class="btn" href="#model-h">See the model</a></p>
+    </div>
+    <div class="span-5">
+      <div class="demo" data-roi-demo><noscript><p>Cost per day = owner's lost rent + extended GC costs. Breakeven days = fee / cost per day.</p></noscript></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="wrap" aria-labelledby="model-h">
+  <h2 id="model-h">The model</h2>
+  <p class="lede" style="margin-top:20px">A sheet the client can edit. The client is anonymized and the billing rate is assumed.</p>
+  <div class="grid" style="margin-top:40px;align-items:start">
+    <div class="span-7">
+      <div class="sheet frag" data-ui><table style="min-width:0">
+        <thead><tr><th scope="col">Input, sample warehouse</th><th scope="col">Base</th><th scope="col">Source</th></tr></thead>
+        <tbody>
+          <tr><td>Building size</td><td>200,000 sq ft</td><td>Recent local projects</td></tr>
+          <tr><td>All-in cost</td><td>$110 / sq ft</td><td>National cost guide</td></tr>
+          <tr><td>Industrial rent, net</td><td>$6.23 / sq ft / yr</td><td>Broker market report, Q3 2026</td></tr>
+          <tr><td>GC general conditions</td><td>7.5% of hard cost</td><td>Source's warehouse range, 6 to 9%</td></tr>
+          <tr><td>Construction schedule</td><td>365 days</td><td>Recent local projects</td></tr>
+          <tr><td>Coordinator hours</td><td>118</td><td>Estimated from the scope of work</td></tr>
+          <tr><td>Billing rate</td><td>$125 / hr</td><td>Assumed</td></tr>
+        </tbody></table></div>
+      <p class="frag-cap">Inputs tab, each with its source. The calculator above also assumes hard cost is 80% of all-in cost.</p>
+    </div>
+    <div class="span-5">
+      <div class="sheet frag" data-ui><table style="min-width:0">
+        <thead><tr><th scope="col">Result</th><th scope="col">Warehouse</th><th scope="col">Mixed-use</th></tr></thead>
+        <tbody>
+          <tr><td>Cost per day</td><td>$7,030</td><td>$10,589</td></tr>
+          <tr><td>Breakeven days</td><td>2.1</td><td>2.4</td></tr>
+          <tr><td>Breakeven days, owner's rent only</td><td>4.3</td><td>4.9</td></tr>
+          <tr><td>Breakeven days, downside case</td><td>10.3</td><td>11.4</td></tr>
+          <tr><td>Breakeven days, fee at 0.5% of cost</td><td>15.6</td><td>23.6</td></tr>
+          <tr><td>Expected days avoided</td><td>18</td><td>18</td></tr>
+          <tr><td>Cost per day if the owner sells at completion</td><td>$10,649</td><td>$21,462</td></tr>
+        </tbody></table></div>
+      <p class="frag-cap">Results tab, breakeven first.</p>
+      <div class="frag chat" data-ui style="margin-top:24px">
+        <p class="who">Research plan, seven branches</p>
+        <ul><li>The utility's hookup process</li><li>Who handles hookups today</li><li>Missouri delay evidence</li><li>ROI inputs</li><li>Fee benchmarks</li><li>Other utilities</li><li>The firm's other services</li></ul>
+        <p>One lead agent split the work, each branch ran as its own agent, and a fresh agent wrote the summary. Then a quality check and the math re-run in code.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="notes-h">
+  <div class="grid">
+    <div class="span-5"><h2 id="notes-h">Caveats in the sheet</h2><p class="lede" style="margin-top:20px">Anyone editing the sheet sees the limits first.</p></div>
+    <div class="span-7">
+      <div class="frag chat" data-ui>
+        <p class="who">Notes tab</p>
+        <ul>
+          <li>Illustrative model. Days avoided is the most uncertain input: no Missouri source measures hookup delay.</li>
+          <li>Lead with breakeven days. They don't depend on days avoided, but they do depend on the hours estimate and on counting contractor costs.</li>
+          <li>The mixed-use case assumes full occupancy from day one; a new building leases up over months.</li>
+          <li>The owner-sells method is never added to the rent method.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="calls-h">
+  <h2 id="calls-h" style="margin-bottom:40px">Key calls</h2>
+  <div class="calls">
+    <article class="call">
+      <h3>Put a number on the value</h3>
+      <p>At the midterm the client asked us to go deeper. Their value was easy to describe and hard to price, so I made ROI the focus and put it in a sheet they could edit.</p>
+    </article>
+    <article class="call">
+      <h3>Split the research before running it</h3>
+      <p>One broad research prompt gets broad answers. I split the question into seven branches that ran in parallel, and had a fresh agent that never saw them write the summary.</p>
+    </article>
+    <article class="call">
+      <h3>Check it before it reaches me</h3>
+      <p>I had every result re-run in code and reviewed before it came back to me. The first review caught a cost range wider than our own source, which moved breakeven from about 1 day to 2.1.</p>
+    </article>
+    <article class="call">
+      <h3>A snapshot isn't a year</h3>
+      <p>Our market sizing treated one quarter of construction as a full year. I caught it by asking which period the number covered, and we corrected it.</p>
+    </article>
+  </div>
+</section>
+
+<nav class="next wrap" aria-label="Next build"><span class="small">Back to all builds</span><a href="index.html#builds">Five builds</a></nav>
+
+</main>
+<footer class="footer" id="contact">
+  <div class="footer-name">
+    <img class="headshot" src="assets/img/headshot-480.jpg" alt="Portrait of Lance Young" width="480" height="480" loading="lazy">
+    <p class="big">Lance Young</p>
+  </div>
+  <div class="row">
+    <p>Sophomore at WashU Olin. Business Team Lead, WashU Racing.</p>
+    <ul>
+      <li><a href="mailto:ldyoung0814@gmail.com">ldyoung0814@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/lanceyoung88">LinkedIn</a></li>
+      <li><a href="assets/Lance-Young-Resume-2026.pdf">Resume</a></li>
+    </ul>
+  </div>
+  <div class="row"><p>Photos and footage by me, WashU Racing 2026. Built with Claude.</p></div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

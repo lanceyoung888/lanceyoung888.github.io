@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-filing trackers | Lance Young</title>
+<meta name="description" content="The entry-row pattern Lance Young designed for his task, budget, sponsorship and internship trackers, and the calls that cut his task tracker from seven filters to four.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Self-filing trackers | Lance Young">
+<meta property="og:description" content="The entry-row pattern Lance Young designed for his task, budget, sponsorship and internship trackers, and the calls that cut his task tracker from seven filters to four.">
+<meta property="og:url" content="https://lanceyoung888.github.io/spreadsheets.html">
+<meta property="og:image" content="https://lanceyoung888.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="nav">
+  <a class="mark" href="index.html">Lance Young</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="index.html#builds">Builds</a></li>
+    <li><a href="index.html#how">How I work</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="assets/Lance-Young-Resume-2026.pdf">Resume</a></li>
+  </ul></nav>
+</header>
+<main>
+<section class="case-hero wrap" aria-labelledby="top">
+  <h1 id="top">Self-filing trackers</h1>
+  <p class="lede" style="margin-top:32px;max-width:48rem">My task, budget, sponsorship and internship trackers all use one setup: type into the yellow row and the sheet files it, sorts it and updates the formulas. I designed the layouts and Claude wrote the formulas and scripts.</p>
+  <div class="figures">
+    <div><strong>800+</strong><span>line items logged in my budget this year</span></div>
+    <div><strong>139</strong><span>tasks finished and archived since August</span></div>
+    <div><strong>4 sheets</strong><span>built on the same entry row</span></div>
+  </div>
+  <p style="margin-top:40px"><a class="btn" href="#v-h">See what changed</a></p>
+  <div class="demo" data-entry-demo style="margin-top:56px"><noscript><p>The live entry row needs JavaScript.</p></noscript></div>
+</section>
+
+<section class="wrap" aria-labelledby="pattern-h">
+  <h2 id="pattern-h">One pattern, four sheets</h2>
+  <div class="drawing" style="margin-top:40px">
+    <svg viewBox="0 0 1000 330" role="img" aria-labelledby="pt-t pt-d">
+      <title id="pt-t">The entry-row pattern</title>
+      <desc id="pt-d">A typed entry in the input row fires an edit trigger, which files the row, sorts the list and rewrites each formula. The same pattern runs the task tracker, budget, sponsorship tracker and internship tracker.</desc>
+      <g fill="none" stroke="#E6E8EC" stroke-width="1.4">
+        <rect x="10" y="40" width="200" height="70" fill="#5A4E1E" stroke="#F0C94A"/>
+        <rect x="270" y="40" width="200" height="70"/><rect x="530" y="40" width="200" height="70"/><rect x="790" y="40" width="200" height="70"/>
+      </g>
+      <g stroke="#E6E8EC" stroke-width="1.4" fill="#E6E8EC">
+        <line x1="210" y1="75" x2="264" y2="75"/><path d="M264 70 L270 75 L264 80 Z"/>
+        <line x1="470" y1="75" x2="524" y2="75"/><path d="M524 70 L530 75 L524 80 Z"/>
+        <line x1="730" y1="75" x2="784" y2="75"/><path d="M784 70 L790 75 L784 80 Z"/>
+      </g>
+      <g font-size="15" fill="#F4F5F7" text-anchor="middle">
+        <text x="110" y="70">Type into row 2</text><text x="110" y="90">the yellow input row</text>
+        <text x="370" y="70">Edit trigger fires</text><text x="370" y="90">when Priority is set</text>
+        <text x="630" y="70">Row filed and sorted</text><text x="630" y="90">input row cleared</text>
+        <text x="890" y="70">Formulas rewritten</text><text x="890" y="90">row by row</text>
+      </g>
+      <g stroke="#9AA1AC" stroke-width="1" fill="none">
+        <line x1="370" y1="110" x2="370" y2="150"/><line x1="370" y1="150" x2="410" y2="150"/>
+        <line x1="890" y1="110" x2="890" y2="150"/><line x1="890" y1="150" x2="850" y2="150"/>
+      </g>
+      <g font-size="14" fill="#F27069">
+        <text x="416" y="154">Typing, not a button</text>
+        <text x="844" y="154" text-anchor="end">Formulas follow their row</text>
+      </g>
+      <g stroke="#9AA1AC" stroke-width="1"><line x1="10" y1="220" x2="990" y2="220"/><line x1="10" y1="212" x2="10" y2="228"/><line x1="990" y1="212" x2="990" y2="228"/></g>
+      <g font-size="15" fill="#F4F5F7" text-anchor="middle">
+        <text x="135" y="270">Task tracker</text><text x="135" y="292" fill="#C9CDD4" font-size="13">tasks sorted by due date</text>
+        <text x="380" y="270">Budget</text><text x="380" y="292" fill="#C9CDD4" font-size="13">charges, newest first</text>
+        <text x="625" y="270">Sponsorship tracker</text><text x="625" y="292" fill="#C9CDD4" font-size="13">for the racing team</text>
+        <text x="870" y="270">Internship tracker</text><text x="870" y="292" fill="#C9CDD4" font-size="13">applications by deadline</text>
+      </g>
+    </svg>
+    <ol class="flow-list">
+      <li><b>Type into row 2</b><span>the yellow input row</span></li>
+      <li><b>Edit trigger fires</b><span>when Priority is set</span><span class="why">Typing, not a button</span></li>
+      <li><b>Row filed and sorted</b><span>input row cleared</span></li>
+      <li><b>Formulas rewritten</b><span>row by row</span><span class="why">Formulas follow their row</span></li>
+      <li><span>The same pattern runs the task tracker, budget, sponsorship tracker and internship tracker.</span></li>
+    </ol>
+  </div>
+</section>
+
+
+<section class="wrap" aria-labelledby="inside-h">
+  <h2 id="inside-h">Inside the sheets</h2>
+  <p class="lede" style="margin-top:20px">The real layouts, with made-up tasks and amounts.</p>
+  <div class="grid" style="margin-top:40px;align-items:start">
+    <div class="span-6">
+      <div class="frag" data-ui>
+        <div class="stat-cards">
+          <div>Active tasks<b>12</b></div><div>Overdue<b>1</b></div><div>Due today<b>2</b></div>
+          <div>Next 7 days<b>5</b></div><div>No due date<b>1</b></div><div>Done, last 7 days<b>5</b></div>
+        </div>
+        <div class="sheet" style="border-radius:0"><table style="min-width:0"><tbody>
+          <tr><th scope="row">Area</th><td>All</td><th scope="row">Priority</th><td>High</td></tr>
+          <tr><th scope="row">Type</th><td>All</td><th scope="row">Due</th><td>This Week</td></tr>
+          <tr><td colspan="4">2 tasks match: Problem set 9 (Statistics, 2 d left), Reading response 7 (Philosophy, TODAY)</td></tr>
+        </tbody></table></div>
+      </div>
+      <p class="frag-cap">Task tracker dashboard with the four filters I kept.</p>
+    </div>
+    <div class="span-6">
+      <div class="sheet frag" data-ui><table style="min-width:0">
+        <thead><tr><th scope="col">Task</th><th scope="col">Area</th><th scope="col">Due date</th><th scope="col">Completed on</th></tr></thead>
+        <tbody>
+          <tr><td>Problem set 8</td><td>Statistics</td><td>11/24/2026</td><td>11/23/2026</td></tr>
+          <tr><td>Case diary entry</td><td>Internships</td><td>11/25/2026</td><td>11/25/2026</td></tr>
+          <tr><td>Reading response 6</td><td>Philosophy</td><td>11/26/2026</td><td>11/24/2026</td></tr>
+          <tr><td>Sponsor form review</td><td>Racing</td><td>11/27/2026</td><td>11/26/2026</td></tr>
+          <tr><td>Quiz 7</td><td>Psychology</td><td>11/30/2026</td><td>11/30/2026</td></tr>
+          <tr><td>Client research doc</td><td>Consulting club</td><td>12/1/2026</td><td>11/30/2026</td></tr>
+        </tbody></table></div>
+      <p class="frag-cap">Archive tab. Finished tasks land here with the date.</p>
+    </div>
+    <div class="span-6">
+      <div class="sheet frag" data-ui><table style="min-width:0">
+        <thead><tr><th scope="col">Month</th><th scope="col">Spent</th><th scope="col">Income</th><th scope="col">Budgeted</th><th scope="col">Remaining</th></tr></thead>
+        <tbody>
+          <tr><td>September</td><td>$642.10</td><td>$310.00</td><td>$600</td><td>$267.90</td></tr>
+          <tr><td>October</td><td>$588.45</td><td>$295.50</td><td>$600</td><td>$307.05</td></tr>
+          <tr><td>November</td><td>$701.20</td><td>$180.00</td><td>$600</td><td>$78.80</td></tr>
+          <tr><td>December</td><td>$212.40</td><td>$0.00</td><td>$600</td><td>$387.60</td></tr>
+          <tr><td>Year to date</td><td>$6,904.33</td><td>$2,410.75</td><td>$7,200</td><td>$2,706.42</td></tr>
+        </tbody></table></div>
+      <p class="frag-cap">Budget dashboard, monthly summary.</p>
+    </div>
+    <div class="span-6">
+      <div class="sheet frag" data-ui><table style="min-width:0">
+        <thead><tr><th scope="col">Vendor</th><th scope="col">Cost</th><th scope="col">Date</th><th scope="col">Account</th><th scope="col">Budget</th></tr></thead>
+        <tbody>
+          <tr class="input"><td>Type here</td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>campus bookstore</td><td>$42.18</td><td>11/20/2026</td><td>Card A</td><td>School</td></tr>
+          <tr><td>coffee shop</td><td>$6.75</td><td>11/19/2026</td><td>Card B</td><td>Food</td></tr>
+          <tr><td>streaming service</td><td>$13.99</td><td>11/18/2026</td><td>Card A</td><td>Subscriptions</td></tr>
+          <tr><td>film lab</td><td>$16.70</td><td>11/17/2026</td><td>Card B</td><td>Camera</td></tr>
+          <tr><td>train ticket</td><td>$24.00</td><td>11/15/2026</td><td>Card A</td><td>misc</td></tr>
+        </tbody></table></div>
+      <p class="frag-cap">Budget charges, newest first, input row on top.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="calls-h">
+  <h2 id="calls-h" style="margin-bottom:40px">Key calls</h2>
+  <div class="calls">
+    <article class="call">
+      <h3>Step back when it got cluttered</h3>
+      <p>Version 3 had seven filters, dependent dropdowns and an urgency score. I scrapped it and rebuilt it simpler. I've used version 5 every day since August.</p>
+    </article>
+    <article class="call">
+      <h3>Archive, don't hide</h3>
+      <p>Claude suggested hiding finished tasks with a filter. I wanted them out of the list entirely, so finished tasks move to an archive tab, with a confirmation first so nothing gets archived by accident.</p>
+    </article>
+    <article class="call">
+      <h3>Apps Script does the busywork</h3>
+      <p>Adding a task used to mean inserting a row and re-sorting by hand, even with shortcuts and formulas. I had Apps Script do it all automatically: pick a priority and the task files itself.</p>
+    </article>
+    <article class="call">
+      <h3>Budget numbers I can trust</h3>
+      <p>Reimbursed team expenses stay out, card payments stay out, and trading only counts as net profit. Every load has to match the bank statement before it goes in.</p>
+    </article>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="v-h">
+  <div class="grid" style="align-items:end">
+    <div class="span-7">
+      <h2 id="v-h">Iterative improvements</h2>
+      <p class="lede" style="margin-top:20px">What changed from version 3 to version 5, counted from the two versions of the sheet.</p>
+    </div>
+    <p class="span-5" style="text-align:right"><a href="https://github.com/lanceyoung888/lanceyoung888.github.io/blob/main/code/spreadsheets/task_tracker.gs" target="_blank" rel="noopener">Read the task tracker script</a></p>
+  </div>
+  <table class="bom" style="margin-top:40px">
+    <thead><tr><th scope="col"></th><th scope="col">Version 3</th><th scope="col">Version 5</th><th scope="col">What improved</th></tr></thead>
+    <tbody>
+      <tr><td>Dashboard filters</td><td data-label="Version 3">7</td><td data-label="Version 5">4</td><td data-label="What improved">Faster to filter, less to look at</td></tr>
+      <tr><td>Data columns</td><td data-label="Version 3">11, two of them helper formulas</td><td data-label="Version 5">8, one formula</td><td data-label="What improved">Less to scan and less to break</td></tr>
+      <tr><td>Dependent dropdowns</td><td data-label="Version 3">Yes</td><td data-label="Version 5">No, one flat Area list</td><td data-label="What improved">New areas show up everywhere right away</td></tr>
+      <tr><td>Finished tasks</td><td data-label="Version 3">Hidden by a filter</td><td data-label="Version 5">Moved to an archive</td><td data-label="What improved">The active list only shows what's left</td></tr>
+      <tr><td>Adding a task</td><td data-label="Version 3">Insert a row, re-sort</td><td data-label="Version 5">Type in the input row</td><td data-label="What improved">One row to fill in, no sorting by hand</td></tr>
+      <tr><td>Scripts</td><td data-label="Version 3">None</td><td data-label="Version 5">Four functions</td><td data-label="What improved">Filing, sorting and archiving run on their own</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="wrap" aria-labelledby="live-h">
+  <h2 id="live-h">The real thing</h2>
+  <p class="lede" style="margin-top:20px">My task tracker on a copy with made-up tasks. A task files itself, then a finished one goes to the archive.</p>
+  <div class="scroll-x"><video class="video clip" style="margin-top:40px" src="assets/img/demo-tasks.mp4" poster="assets/img/demo-tasks-poster.jpg" autoplay muted loop playsinline aria-label="Screen recording of the task tracker: a new task typed into row 2 files itself in due date order, then a task marked Complete asks to archive and moves to the Archive tab"></video></div>
+</section>
+
+<nav class="next wrap" aria-label="Next build"><span class="small">Next build</span><a href="ai-operations.html">AI operations system</a></nav>
+
+</main>
+<footer class="footer" id="contact">
+  <div class="footer-name">
+    <img class="headshot" src="assets/img/headshot-480.jpg" alt="Portrait of Lance Young" width="480" height="480" loading="lazy">
+    <p class="big">Lance Young</p>
+  </div>
+  <div class="row">
+    <p>Sophomore at WashU Olin. Business Team Lead, WashU Racing.</p>
+    <ul>
+      <li><a href="mailto:ldyoung0814@gmail.com">ldyoung0814@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/lanceyoung88">LinkedIn</a></li>
+      <li><a href="assets/Lance-Young-Resume-2026.pdf">Resume</a></li>
+    </ul>
+  </div>
+  <div class="row"><p>Photos and footage by me, WashU Racing 2026. Built with Claude.</p></div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

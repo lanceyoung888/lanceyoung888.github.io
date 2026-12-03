@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sponsorship operations | Lance Young</title>
+<meta name="description" content="How Lance Young designed WashU Racing's sponsor proposal system: one run per company, a rule check that rejects bad drafts, and a tracker that only moves on evidence.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sponsorship operations | Lance Young">
+<meta property="og:description" content="How Lance Young designed WashU Racing's sponsor proposal system: one run per company, a rule check that rejects bad drafts, and a tracker that only moves on evidence.">
+<meta property="og:url" content="https://lanceyoung888.github.io/sponsorship.html">
+<meta property="og:image" content="https://lanceyoung888.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="nav">
+  <a class="mark" href="index.html">Lance Young</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="index.html#builds">Builds</a></li>
+    <li><a href="index.html#how">How I work</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="assets/Lance-Young-Resume-2026.pdf">Resume</a></li>
+  </ul></nav>
+</header>
+<main>
+<section class="case-hero wrap" aria-labelledby="top">
+  <div class="grid">
+    <div class="span-7">
+      <h1 id="top">Sponsorship operations</h1>
+      <p class="lede" style="margin-top:32px">Every sponsor needs University approval before we can work with them, and each proposal took almost an hour by hand. I built a system that writes the form, checks it against our rules, files it and updates our tracker in one run.</p>
+      <div class="figures">
+        <div><strong>$700k+</strong><span>in sponsorships our business team manages</span></div>
+        <div><strong>60+</strong><span>hours saved a semester, including forms for prospective sponsors</span></div>
+        <div><strong>30+</strong><span>sponsors tracked through the system</span></div>
+      </div>
+      <p style="margin-top:40px"><a class="btn" href="#hub-h">See the tracker</a></p>
+    </div>
+    <figure class="span-5">
+      <img class="photo tall" src="assets/img/car-overhead-tall-1100.jpg" alt="Overhead view of the car's nose and sidepod covered in sponsor logos" width="1100" height="1375">
+      <figcaption>Sponsor logos on WUFR-26 at Formula SAE Michigan.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="flow-h">
+  <h2 id="flow-h">How it runs</h2>
+  <p class="lede" style="margin-top:20px">One command with a company name. The research, evidence and contract steps run as Claude skills; the published script covers the form and tracker. The red callouts are my rules.</p>
+  <div class="drawing" style="margin-top:40px">
+    <svg viewBox="0 0 1000 470" role="img" aria-labelledby="flow-t flow-d">
+      <title id="flow-t">Sponsor proposal flow</title>
+      <desc id="flow-d">Company name, capped research, drafted answers, rule check, form document, tracker row, my review, University submission, evidence check and contract tracking, with callouts marking where Lance's rules apply.</desc>
+      <g fill="none" stroke="#E6E8EC" stroke-width="1.4">
+        <rect x="10" y="150" width="150" height="64"/><rect x="210" y="150" width="150" height="64"/><rect x="410" y="150" width="150" height="64"/>
+        <rect x="610" y="150" width="150" height="64" stroke="#E5343D" stroke-width="2.2"/><rect x="810" y="150" width="180" height="64"/>
+        <rect x="810" y="300" width="180" height="64"/><rect x="610" y="300" width="150" height="64" stroke="#E5343D" stroke-width="2.2"/><rect x="410" y="300" width="150" height="64"/>
+        <rect x="210" y="300" width="150" height="64" stroke="#E5343D" stroke-width="2.2"/><rect x="10" y="300" width="150" height="64"/>
+      </g>
+      <g stroke="#E6E8EC" stroke-width="1.4" fill="#E6E8EC">
+        <line x1="160" y1="182" x2="204" y2="182"/><path d="M204 177 L210 182 L204 187 Z"/>
+        <line x1="360" y1="182" x2="404" y2="182"/><path d="M404 177 L410 182 L404 187 Z"/>
+        <line x1="560" y1="182" x2="604" y2="182"/><path d="M604 177 L610 182 L604 187 Z"/>
+        <line x1="760" y1="182" x2="804" y2="182"/><path d="M804 177 L810 182 L804 187 Z"/>
+        <line x1="900" y1="214" x2="900" y2="294"/><path d="M895 294 L900 300 L905 294 Z"/>
+        <line x1="810" y1="332" x2="766" y2="332"/><path d="M766 327 L760 332 L766 337 Z"/>
+        <line x1="610" y1="332" x2="566" y2="332"/><path d="M566 327 L560 332 L566 337 Z"/>
+        <line x1="410" y1="332" x2="366" y2="332"/><path d="M366 327 L360 332 L366 337 Z"/>
+        <line x1="210" y1="332" x2="166" y2="332"/><path d="M166 327 L160 332 L166 337 Z"/>
+      </g>
+      <g font-size="15" fill="#F4F5F7" text-anchor="middle">
+        <text x="85" y="178">Company</text><text x="85" y="198">name</text>
+        <text x="285" y="178">Research agent</text><text x="285" y="198">capped searches</text>
+        <text x="485" y="178">Answers</text><text x="485" y="198">drafted as data</text>
+        <text x="685" y="178" fill="#F27069">Rule check</text><text x="685" y="198">pass or reject</text>
+        <text x="900" y="178">Form doc from the</text><text x="900" y="198">University's template</text>
+        <text x="900" y="328">Tracker row</text><text x="900" y="348">added or updated</text>
+        <text x="685" y="328" fill="#F27069">My review</text><text x="685" y="348">first form by hand</text>
+        <text x="485" y="328">Submitted to</text><text x="485" y="348">the University</text>
+        <text x="285" y="328" fill="#F27069">Evidence check</text><text x="285" y="348">emails or messages</text>
+        <text x="85" y="328">Flags contract</text><text x="85" y="348">requirements</text>
+      </g>
+      <g stroke="#9AA1AC" stroke-width="1" fill="none">
+        <line x1="285" y1="150" x2="285" y2="96"/><line x1="285" y1="96" x2="330" y2="96"/>
+        <line x1="685" y1="150" x2="685" y2="56"/><line x1="685" y1="56" x2="730" y2="56"/>
+        <line x1="900" y1="150" x2="900" y2="110"/><line x1="900" y1="110" x2="990" y2="110"/>
+        <line x1="85" y1="364" x2="85" y2="440"/><line x1="85" y1="440" x2="130" y2="440"/>
+      </g>
+      <g font-size="14" fill="#F27069">
+        <text x="336" y="100">General asks, rounded estimates</text>
+        <text x="736" y="60">Rules from my corrections</text>
+        <text x="990" y="102" text-anchor="end">Every checkbox path tested</text>
+        <text x="136" y="444">Sponsorships over $10k need a contract</text>
+      </g>
+    </svg>
+    <ol class="flow-list">
+      <li><b>Company name</b></li>
+      <li><b>Research agent</b><span>capped searches</span><span class="why">General asks, rounded estimates</span></li>
+      <li><b>Answers</b><span>drafted as data</span></li>
+      <li><b class="rule">Rule check</b><span>pass or reject</span><span class="why">Rules from my corrections</span></li>
+      <li><b>Form doc from the University's template</b><span class="why">Every checkbox path tested</span></li>
+      <li><b>Tracker row</b><span>added or updated</span></li>
+      <li><b class="rule">My review</b><span>first form by hand</span></li>
+      <li><b>Submitted to the University</b></li>
+      <li><b class="rule">Evidence check</b><span>emails or messages</span></li>
+      <li><b>Flags contract requirements</b><span class="why">Sponsorships over $10k need a contract</span></li>
+    </ol>
+  </div>
+</section>
+
+
+<section class="wrap" aria-labelledby="run-h">
+  <div class="grid">
+    <div class="span-4">
+      <h2 id="run-h">What one run produces</h2>
+      <p class="lede" style="margin-top:20px">Part of a finished proposal, ready for University review. The company is made up.</p>
+      <p style="margin-top:24px"><a href="https://github.com/lanceyoung888/lanceyoung888.github.io/blob/main/code/sponsorship/forms_writer.gs" target="_blank" rel="noopener">Read the form writer script</a></p>
+    </div>
+    <div class="span-8">
+      <div class="frag doc" data-ui>
+        <p class="dt">Summit Alloys Sponsorship Proposal</p>
+        <p>Prepared by: Team contact · Date: November 1, 2026</p>
+        <p class="dq">Select the sponsorship type(s) you are proposing for approval</p>
+        <p class="da">Materials Donation (Physical Items)</p>
+        <p class="dq">What is the specific need from your group that this company will fulfill?</p>
+        <p class="da">Our fuel tank and baffles need 0.063 in. 5052-H32 aluminum sheet for the 2027 car.</p>
+        <p class="dq">What is the specific equipment or physical items you are seeking?</p>
+        <p class="da">Aluminum sheet for the fuel tank and baffles, about $300.</p>
+        <p class="dq">What would the sponsor receive in exchange for their donation?</p>
+        <p class="da">Their logo on our car and team apparel and a social media post thanking them, subject to University approval.</p>
+        <p class="dq">When would you plan to approach this company?</p>
+        <p class="da">As soon as this form is approved.</p>
+      </div>
+      <p class="frag-cap">An excerpt, in the University's question order.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="calls-h">
+  <h2 id="calls-h" style="margin-bottom:40px">Key calls</h2>
+  <div class="calls">
+    <article class="call">
+      <h3>Map every path on the form first</h3>
+      <p>The University's form only shows some questions after you tick certain boxes, so I had Claude test every box before building the template.</p>
+    </article>
+    <article class="call">
+      <h3>Approve one, then batch the rest</h3>
+      <p>A bad submission goes straight to University staff with our name on it. I approved the first one by hand and the rest ran the same way.</p>
+    </article>
+    <article class="call">
+      <h3>Make it refuse bad drafts</h3>
+      <p>I kept fixing the same things: em dashes, filler words, answers that ran long. So I turned my corrections into a rule check that rejects the draft.</p>
+    </article>
+    <article class="call">
+      <h3>Status moves on evidence only</h3>
+      <p>Claude offered to update our tracker from its own read of the emails. I said no. Now a status only changes when an email or message backs it up.</p>
+    </article>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="hub-h">
+  <div class="grid">
+    <div class="span-4">
+      <h2 id="hub-h">The tracker</h2>
+      <p class="lede" style="margin-top:20px">Type a company into row 2 and the script files it. The Days Left colors are my deadlines: six weeks out, seven days out, overdue, and dark green once the contract is signed. Sponsorships over $10k need a contract; smaller ones are usually marked No Contract Needed.</p>
+    </div>
+    <div class="span-8">
+      <div class="scroll-x"><video class="video clip" src="assets/img/demo-hub.mp4" poster="assets/img/demo-hub-poster.jpg" autoplay muted loop playsinline aria-label="Screen recording of the sponsorship tracker: a company typed into row 2 files itself into the list, then two sponsors set to Contract confirmed turn their Days Left cells dark green"></video></div>
+      <p class="frag-cap">The real tracker on a copy with made-up sponsors.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-label="Photo">
+  <figure><img class="photo wide" src="assets/img/car-autocross-1100.jpg" srcset="assets/img/car-autocross-1100.jpg 1100w, assets/img/car-autocross.jpg 2200w" sizes="100vw" alt="The WashU Racing car rounding cones on the autocross course at Formula SAE Michigan" width="1100" height="733" loading="lazy"><figcaption>Autocross at Formula SAE Michigan, May 2026.</figcaption></figure>
+</section>
+
+<nav class="next wrap" aria-label="Next build"><span class="small">Next build</span><a href="spreadsheets.html">Self-filing trackers</a></nav>
+
+</main>
+<footer class="footer" id="contact">
+  <div class="footer-name">
+    <img class="headshot" src="assets/img/headshot-480.jpg" alt="Portrait of Lance Young" width="480" height="480" loading="lazy">
+    <p class="big">Lance Young</p>
+  </div>
+  <div class="row">
+    <p>Sophomore at WashU Olin. Business Team Lead, WashU Racing.</p>
+    <ul>
+      <li><a href="mailto:ldyoung0814@gmail.com">ldyoung0814@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/lanceyoung88">LinkedIn</a></li>
+      <li><a href="assets/Lance-Young-Resume-2026.pdf">Resume</a></li>
+    </ul>
+  </div>
+  <div class="row"><p>Photos and footage by me, WashU Racing 2026. Built with Claude.</p></div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
