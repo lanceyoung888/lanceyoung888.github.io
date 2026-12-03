@@ -319,3 +319,21 @@ body::after {
     radial-gradient(60% 70% at 0% 100%, oklch(0.58 0.21 26 / 0.26), transparent 70%); }
 .lift { text-shadow: 0 1px 2px oklch(0 0 0 / 0.5), 0 4px 30px oklch(0.5 0.2 26 / 0.5); }
 .home .accs { max-width: none; }
+
+/* Build sections open to a clip or screenshot of the real thing */
+.acc-b.has-media { max-width: none; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(20px, 3vw, 48px); align-items: start; }
+.acc-copy { max-width: 52ch; }
+.acc-media { margin: 0; }
+.acc-media img, .acc-media video { width: 100%; height: auto; border-radius: 8px; display: block; background: var(--surface); }
+.acc-media figcaption { margin-top: 8px; }
+@media (max-width: 800px) { .acc-b.has-media { grid-template-columns: 1fr; } }
+
+/* Preview that follows the cursor over a closed build */
+.peek { position: fixed; left: 0; top: 0; z-index: 40; width: 300px; pointer-events: none; opacity: 0; scale: 0.92; transition: opacity 160ms ease, scale 200ms ease; }
+.peek.on { opacity: 1; scale: 1; }
+.peek img { width: 100%; height: auto; border-radius: 8px; box-shadow: 0 18px 50px oklch(0 0 0 / 0.5), 0 0 0 1px oklch(1 0 0 / 0.08); }
+
+/* Fade up once on scroll (only when the script is running) */
+.js .reveal { opacity: 0; translate: 0 18px; transition: opacity 600ms ease, translate 600ms cubic-bezier(.2,.7,.2,1); }
+.js .reveal.in { opacity: 1; translate: 0 0; }
+@media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; translate: none; } }
