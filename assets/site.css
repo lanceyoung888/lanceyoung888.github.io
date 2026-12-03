@@ -248,3 +248,37 @@ h2.h3 { font-size: var(--step-h3); line-height: 1.2; letter-spacing: -0.01em; }
 @media (max-width: 700px) {
   .scroll-x > video { min-width: 720px; }
 }
+
+/* Expandable headers: each item starts closed, + opens it */
+.accs { margin-top: clamp(28px, 3vw, 40px); max-width: 960px; border-top: 1px solid var(--line-strong); }
+.acc { border-bottom: 1px solid var(--line); }
+.acc summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 22px 0; cursor: pointer; }
+.acc summary::-webkit-details-marker { display: none; }
+.acc-t { font-size: var(--step-h3); font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; transition: color 120ms ease; }
+.acc summary:hover .acc-t { color: var(--accent-text); }
+.acc-i { position: relative; flex: none; width: 18px; height: 18px; }
+.acc-i::before, .acc-i::after { content: ""; position: absolute; left: 0; top: 50%; width: 18px; height: 2px; margin-top: -1px; background: var(--ink-2); transition: transform 200ms ease, background-color 120ms ease; }
+.acc-i::after { transform: rotate(90deg); }
+.acc[open] .acc-i::after { transform: rotate(0deg); }
+.acc summary:hover .acc-i::before, .acc summary:hover .acc-i::after { background: var(--accent-text); }
+.acc-b { padding: 0 0 26px; max-width: 64ch; color: var(--ink-2); }
+.acc-more { margin-top: 12px; }
+.acc-more a { color: var(--ink); font-weight: 600; }
+@supports (interpolate-size: allow-keywords) {
+  :root { interpolate-size: allow-keywords; }
+  .acc::details-content { height: 0; overflow: clip; transition: height 220ms ease, content-visibility 220ms allow-discrete; }
+  .acc[open]::details-content { height: auto; }
+}
+
+/* Soft red washes behind the page, plus film grain for depth */
+body {
+  background:
+    radial-gradient(42vw 34vw at 96% 4%, oklch(0.58 0.21 26 / 0.16), transparent 70%),
+    radial-gradient(38vw 30vw at -4% 38%, oklch(0.58 0.21 26 / 0.10), transparent 70%),
+    radial-gradient(44vw 32vw at 104% 78%, oklch(0.58 0.21 26 / 0.09), transparent 70%),
+    var(--bg);
+}
+body::after {
+  content: ""; position: fixed; inset: 0; z-index: 50; pointer-events: none; opacity: 0.09; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 -0.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
