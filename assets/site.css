@@ -367,12 +367,11 @@ body::after {
 }
 .vpause { display: none; } .js .vpause { display: inline-block; }
 
-/* Heading font: Russo One (WashU Racing's heading font). Body is Roboto.
-   Russo One ships one weight, so headings use 400 to avoid faux bold. */
-:root { --font-head: "Russo One", "Roboto", system-ui, sans-serif; }
+/* Heading font: Saira Semi Condensed. Body is Roboto. */
+:root { --font-head: "Saira Semi Condensed", "Roboto", system-ui, sans-serif; }
 h1, h2, h3, .nav .mark, .footer .big, .figures strong, .next a {
   font-family: var(--font-head);
-  font-weight: 400;
+  font-weight: 600;
 }
 h1, h2, .footer .big, .figures strong, .next a { letter-spacing: -0.01em; }
 h3, .nav .mark { letter-spacing: 0; }
