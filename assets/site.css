@@ -14,7 +14,7 @@
   --warn: oklch(0.82 0.13 90);
   --bad: oklch(0.68 0.17 25);
 
-  --font: "Archivo", system-ui, sans-serif;
+  --font: "Roboto", system-ui, sans-serif;
   --step-display: clamp(2.1rem, 0.4rem + 6.8vw, 6.5rem);
   --step-h2: clamp(2rem, 1.3rem + 2.4vw, 3.5rem);
   --step-h3: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
@@ -366,3 +366,13 @@ body::after {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 .vpause { display: none; } .js .vpause { display: inline-block; }
+
+/* Heading font: Russo One (WashU Racing's heading font). Body is Roboto.
+   Russo One ships one weight, so headings use 400 to avoid faux bold. */
+:root { --font-head: "Russo One", "Roboto", system-ui, sans-serif; }
+h1, h2, h3, .nav .mark, .footer .big, .figures strong, .next a {
+  font-family: var(--font-head);
+  font-weight: 400;
+}
+h1, h2, .footer .big, .figures strong, .next a { letter-spacing: -0.01em; }
+h3, .nav .mark { letter-spacing: 0; }
