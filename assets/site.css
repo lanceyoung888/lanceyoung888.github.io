@@ -372,7 +372,6 @@ body::after {
 h1, h2, h3, .nav .mark, .footer .big, .figures strong, .next a {
   font-family: var(--font-head);
   font-stretch: 125%;
-  font-variation-settings: "wdth" 125;
   font-weight: 700;
 }
 h1, h2, .footer .big, .figures strong, .next a { letter-spacing: -0.02em; }
